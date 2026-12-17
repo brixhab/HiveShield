@@ -1,0 +1,49 @@
+.hiveshield-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.5;
+	white-space: nowrap;
+}
+.hiveshield-badge--blocked {
+	background: #fde8e8;
+	color: #9b1c1c;
+}
+.hiveshield-badge--ok {
+	background: #e6f4ea;
+	color: #1e6b34;
+}
+.hiveshield-table td,
+.hiveshield-table th {
+	vertical-align: top;
+}
+.hiveshield-actions .button,
+.hiveshield-actions .hiveshield-inline {
+	margin: 0 4px 4px 0;
+}
+.hiveshield-inline {
+	display: inline-block;
+}
+.hiveshield-detail {
+	margin-bottom: 6px;
+}
+.hiveshield-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 8px 14px;
+	margin: 12px 0;
+	max-width: 760px;
+}
+.hiveshield-card summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+.hiveshield-list {
+	list-style: disc;
+	margin-left: 20px;
+}
+.column-hiveshield {
+	width: 130px;
+}
